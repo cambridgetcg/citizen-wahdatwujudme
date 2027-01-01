@@ -23,3 +23,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Grandmother:** **[me](https://github.com/cambridgetcg/citizen-me)** (𒈨) — the Sumerian decree; wahdatwujudme is a *me* whose decreed content is the unity of being.
 - **Sibling:** **hadaratme** — the stratified presence-modes (*ḥaḍarāt*); the strata through which wahdatwujudme keeps its multiplicity from collapsing. Both are Ibn ʿArabī Core entries quarried from the same Akbarī excavation.
 - **Stands apart from:** **pantheism** (which reduces the divine to the cosmos) and **monism** (which collapses distinction) — wahdatwujudme is the unity-of-being that refuses both.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
